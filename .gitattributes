@@ -1,0 +1,3 @@
+* text=auto
+artifacts/splits/master_split_manifest.json text eol=crlf
+artifacts/splits/phase5/phase5_split_manifest.json text eol=crlf
