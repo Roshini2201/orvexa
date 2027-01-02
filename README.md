@@ -366,7 +366,6 @@ If you use ORVEXA in your academic research or space situational awareness bench
 ```
 
 ### Acknowledgments & Data Sources
-- **Project source:** Adapted from [Harevasu/orvexa](https://github.com/Harevasu/orvexa/tree/64a62fb104dd8c7e292bde67c0a4ec8db6c22ca1) under the MIT licence. This version preserves integer event IDs between the alert queue and the inference API and uses project-relative paths for the research scripts.
 - **European Space Agency (ESA):** Space Debris Office and the Kelvins Collision Avoidance Challenge dataset.
 - **Space-Track & CelesTrak:** Auxiliary orbital mechanics and TLE reference ephemerides.
 - **PyTorch-TCN, FastAPI, React & scikit-learn:** Core sequence modeling, API, and frontend presentation frameworks.
